@@ -217,12 +217,9 @@ No actual divine compile guarantees are provided.
 
 # 📜 License
 
-MIT-ish spiritual license.
+MIT License
 
-Use freely.  
-Modify freely.  
-Ship responsibly.  
-Blame undefined behavior instead of the framework.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 
 ---
